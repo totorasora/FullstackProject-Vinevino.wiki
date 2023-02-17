@@ -1,8 +1,8 @@
-Welcome to the FullstackProject-Vivino wiki!
+Welcome to the FullstackProject-Vinevino wiki!
 
-# Vivino Design Documents
+# Vinevino Design Documents
 
-[Vivino Live]()
+[Vinevino Live]()
 
 + [Feature List](feature-list)
 + [Schema](schema)
