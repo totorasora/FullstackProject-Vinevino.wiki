@@ -1,28 +1,32 @@
 #  Feature List
 
-Vinevino, a Vivino clone, is an application that allows users to publicly rate and share reviews of wine and buy wine.
+Vinevino, a Vivino clone, is an application that allows users to search for wine information, rate and create reviews of wine and also allows users to add wine to wishlist and purchase wine.
 
 ### 1. Hosting (00/00/2023)
 
-### 2. New account creation, login, and guest/demo login (04/04, 2 days)
+### 2. New account creation, login, and guest/demo login (00/00, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
-  + Users can't use certain features without logging in (creating chirps & likes)
+  + Users can't use certain features without logging in (creating reviews & rate & wishlist)
 
-### 3. Chirps (04/06, 2 days)
-  + Logged in users can create chirps
-  + Users can view a list chirps
-  + Logged in users can edit existing chirps
+### 3. Search Wine (00/00, 2 day)
+  + Users can choose category to see wine
+  + Users can search for wine to see information
 
-### 4. Likes (04/10, 2 days)
-  + Logged in users can 'like' chirps
-  + The like count is displayed for each chirp
+### 4. Reviews & Ratings (00/00, 2 days)
+  + Logged in users can create ratings & reviews for a wine
+  + Users can view a list of reviews of a wine
+  + Logged in users can edit/delete existing reviews
 
-### 5. Dashboard and Profile (04/11, 1 day)
-  + Users have a private dashboard of other user's chirps
-  + Users have a public profile of their own chirps
+### 5. Wishlist (00/00, 1 days)
+  + Logged in users can add wine to wishlist
 
-### 6. Search Users (04/12, 1 day)
-  + Users can search for other users through text to see that user's profile
+### 6. Shopping Cart & Purchase (00/00, 1 days)
+  + Users can add wine to cart
+  + Users can purchase items in cart
 
-### 7. Production README (04/13, 0.5 days)
+### 7. Profile (00/00, 1 day)
+  + Users have a private list of 'ratings'
+  + Users have a private list of 'wishlist'
+
+### 8. Production README (00/00, 0.5 days)
