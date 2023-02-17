@@ -1,8 +1,8 @@
 Welcome to the FullstackProject-Vivino wiki!
 
-# Bluebird Design Documents
+# Vivino Design Documents
 
-[Bluebird Live]()
+[Vivino Live]()
 
 + [Feature List](feature-list)
 + [Schema](schema)
