@@ -4,24 +4,24 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `username`        | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many rated_wines`
++ `has_many reviews`
 + `has_many wishlist_wines`
   
-## `ratings`
+## `reviews`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `body`               | string    | not null                       |
+| `rating`             | integer   | not null, primary key          |
+| `body  `             | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -34,15 +34,12 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `name`            | string    | not null, indexed, unique      |
+| `type`            | string    | not null                       |
+| `region`          | string    | not null                       |
+| `pair_food`       | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
-+ `belongs_to chirp`
-+ `belongs_to user`
-
-// We don't need a separate index for `chirp_id` or `user_id` because the first index adds it for us.
++ index on `[:wine_id, :wishlist_id], unique: true`
++ `belongs_to wishlist`
