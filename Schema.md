@@ -14,10 +14,10 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many chirps`
-+ `has_many likes`
++ `has_many rated_wines`
++ `has_many wishlist_wines`
   
-## `chirps`
+## `ratings`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
@@ -30,7 +30,7 @@
 + index on `author_id`
 + `belongs_to author`
   
-## `likes`
+## `wines`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
