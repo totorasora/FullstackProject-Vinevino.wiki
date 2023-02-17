@@ -1,8 +1,8 @@
 #  Feature List
 
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+Vinevino, a Vivino clone, is an application that allows users to publicly rate and share reviews of wine and buy wine.
 
-### 1. Hosting (04/03/20xx)
+### 1. Hosting (00/00/2023)
 
 ### 2. New account creation, login, and guest/demo login (04/04, 2 days)
   + Users can sign up, sign in, log out
