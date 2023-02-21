@@ -40,7 +40,7 @@
 | `price`       | float     | not null                       |
 | `total_price` | float     | not null                       |
 
-+ Joins table between cart and items
++ Joins table between cart and wines
 + `belongs_to :cart`
 + `belongs_to :wine`
 
