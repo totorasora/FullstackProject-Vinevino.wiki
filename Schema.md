@@ -2,7 +2,7 @@
 
 ## `users`
 | column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
+|-------------------|-----------|---------------------------|
 | `id`              | bigint    | not null, primary key     |
 | `username`        | string    | not null                  |
 | `email`           | string    | not null, indexed, unique |         
@@ -13,33 +13,79 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many reviews`
-+ `has_many wishlist_wines`
++ `has_many ratings`
++ `has_one wishlist`
++ `has_one cart`
+
+
+## `carts`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `user_id`     | bigint    | not null, indexed, foreign key |
+
++ `belongs_to user`
+
+
+## `cart_items`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | bigint    | not null, primary key          |
+| `cart_id`     | bigint    | not null, indexed, foreign key |
+| `wine_id`     | bigint    | not null, indexed, foreign key |
+| `quantity`    | integer   | not null                       |
+| `price`       | float     | not null                       |
+| `total_price` | float     | not null                       |
+
+
+## `wishlists`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | bigint    | not null, primary key          |
+| `user_id`   | bigint    | not null, indexed, foreign key |
+
++ `belongs_to user`
+
   
-## `reviews`
+## `ratings`
 | column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
+|----------------------|-----------|--------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `rating`             | integer   | not null, primary key          |
-| `body  `             | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `rating`             | integer   | not null                       |
+| `body`               | string    |                                |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `wine_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
-+ index on `author_id`
-+ `belongs_to author`
++ `user_id` references `users`
++ index on `user_id`
++ `belongs_to a user`
+
   
 ## `wines`
 | column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
+|-------------------|-----------|--------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `name`            | string    | not null, indexed, unique      |
+| `name`            | string    | not null                       |
 | `type`            | string    | not null                       |
 | `region`          | string    | not null                       |
-| `pair_food`       | string    | not null                       |             
+| `country`         | string    | not null                       |
+| `price`           | float     | not null                       |
+| `year`            | integer   | not null                       |
+| `description`     | string    | not null                       |
+| `image`           | string    | not null                       |
+| `winery_id`       | integer   | not null, indexed, foreign key |
+| `grape_id`        | integer   | not null, indexed, foreign key |
+| `food_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `[:wine_id, :wishlist_id], unique: true`
 + `belongs_to wishlist`
+
+
+
+
+
+
