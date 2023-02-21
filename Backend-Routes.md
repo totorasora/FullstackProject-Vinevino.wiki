@@ -15,15 +15,20 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `ratings`
++ `GET /api/ratings` - returns relevant ratings (filtered by `data`/`params`)
++ `GET /api/ratings/:id` - returns rating
++ `POST /api/ratings` - creates a rating
++ `PATCH /api/ratings/:id` - edit a rating
++ `DELETE /api/ratings/:id` - remove a rating
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes/:id` - unlike a chirp
+### `cart_wines`
++ `GET /api/cart_wines` - returns current user's cart items
++ `POST /api/cart_wines` - adds item to the cart
++ `PATCH /api/cart_wines/:id` - edit a item
++ `DELETE /api/cart_wines/:id` - remove a item
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state). 
+### `wishlists`
++ `POST /api/wishlists` - add a wine
++ `DELETE /api/wishlists/:id` - remove a wine
+
