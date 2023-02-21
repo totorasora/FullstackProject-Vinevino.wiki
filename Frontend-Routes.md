@@ -1,20 +1,34 @@
 ## Frontend Routes
 + `/`
-  + `Splash`
+  + `IndexPage`
+
 + `/login`
-  + `SessionForm`
+  + `LoginForm`
+
 + `/signup`
-  + `SessionForm`
-+ `/feed`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/users/:userId`
+  + `SignupForm`
+
++ `/users/userId`
   + `ProfileComponent`
-  + `ChirpIndex`
-    + `ChirpIndexItem`
-+ `/chirps/new`
-  + `ChirpForm`
-+ `/chirps/:chirpId`
-  + `ChirpShow`
-+ `/chirps/:chirpId/edit`
-  + `ChirpForm`
+  + `RaitingsIndex`
+    + `RatingsIndexWine`
+  + `WishlistIndex`
+    + `WishlistIndexWine`
+
++ `/wines/types`
+  + `WinesIndex`
+
++ `/wines/grapes`
+  + `GrapesIndex`
+
++ `/wines/regions`
+  + `RegionsIndex`
+
++ `/ratings/new`
+  + `RatingForm`
+
++ `/ratings/ratingId`
+  + `RatingShow`
+
++ `/ratings/ratingId/edit`
+  + `RatingForm`
