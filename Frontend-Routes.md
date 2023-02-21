@@ -16,13 +16,17 @@
     + `WishlistIndexWine`
 
 + `/wines/types`
-  + `WinesIndex`
+  + `TypesIndex`
 
 + `/wines/grapes`
   + `GrapesIndex`
 
 + `/wines/regions`
   + `RegionsIndex`
+
++ `/wines/wineId`
+  + `WineComponent`
+  + `RatingsIndex`
 
 + `/ratings/new`
   + `RatingForm`
