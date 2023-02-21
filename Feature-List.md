@@ -9,7 +9,7 @@ Vinevino, a Vivino clone, is an application that allows users to search for wine
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating reviews & rate & wishlist)
 
-### 3. Wine View & Filtering (1 day)
+### 3. Wine View & Filtering (2 day)
   + Allow users to see a list of wines on the home page
   + Users can choose category to see wine and see the wine show page
 
