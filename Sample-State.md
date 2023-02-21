@@ -1,39 +1,40 @@
 ```js
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        email: "email@email.com",
+        username: "username",
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        email: "email2@email.com",
+        username: "username2",
       },
       3: {
-        id: 3,a
+        id: 3,
         body: "bluebirds are more like fruit",
         authorId: 11,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+    carts: {
+      1: {
+        id: 1,
+        userId: 3,       
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        userId: 1, 
       }
     },
-    likes: {
+    ratings: {
         1: {
-           id: 1, 
+           id: 1,
+           rating: 4.5,
+           body: "Full bodied. Blackberry cassis plum. Oak. Wood smoke.",
            userId: 2,
-           chirpId: 1
+           wineId: 1,
         }
     }
   },
