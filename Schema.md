@@ -25,7 +25,7 @@
 | `id`          | bigint    | not null, primary key          |
 | `user_id`     | bigint    | not null, indexed, foreign key |
 
-+ `belongs_to user`
++ `belongs_to :user`
 + `has_many :cart_wines`
 + `has_many :wines, through: :cart_wines`
   
@@ -41,6 +41,8 @@
 | `total_price` | float     | not null                       |
 
 + Joins table between cart and items
++ `belongs_to :cart`
++ `belongs_to :wine`
 
 
 ## `wishlists`
@@ -66,7 +68,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `belongs_to a user`
++ `belongs_to :user`
++ `belongs_to :wine`
 
   
 ## `wines`
@@ -81,13 +84,17 @@
 | `year`            | integer   | not null                       |
 | `description`     | string    | not null                       |
 | `image`           | string    | not null                       |
-| `winery_id`       | integer   | not null, indexed, foreign key |
-| `grape_id`        | integer   | not null, indexed, foreign key |
-| `food_id`         | integer   | not null, indexed, foreign key |             
+| `winery`          | integer   | not null                       |       
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `belongs_to wishlist`
++ `has_many :ratings`
++ `has_many :cart_wines`
++ `has_many :carts, through: :cart_wines`
++ `has_many :wishlists`
++ `has_many :users, through: :wishlists`
++ `has_many :wine_grapes`
++ `has_many :grapes, through: :wine_grapes`
 
 
 ## `grapes`
@@ -96,6 +103,9 @@
 | `id`         | integer   | not null, primary key |
 | `grape_type` | string    | not null              |
 
++ `has_many :wine_grapes`
++ `has_many :wines, through: :wine_grapes`
+
 
 ## `wine_grapes`
 | column name | data type | details                        |
@@ -103,6 +113,9 @@
 | `id`        | bigint    | not null, primary key          |
 | `grape_id`  | integer   | not null, indexed, foreign key |
 | `wine_id`   | bigint    | not null, indexed, foreign key |
+
++ `belongs_to :grape`
++ `belongs_to :wine`
 
 
 
