@@ -82,9 +82,12 @@
 | `country`         | string    | not null                       |
 | `price`           | float     | not null                       |
 | `year`            | integer   | not null                       |
-| `description`     | string    | not null                       |
 | `image`           | string    | not null                       |
-| `winery`          | integer   | not null                       |       
+| `winery`          | integer   | not null                       |
+| `bold`            | integer   | not null                       |
+| `tannic`          | integer   | not null                       |
+| `sweet`           | integer   | not null                       |
+| `acidic`          | integer   | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
