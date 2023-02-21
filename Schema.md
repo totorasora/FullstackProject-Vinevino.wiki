@@ -114,16 +114,10 @@
 | `grape_id`  | integer   | not null, indexed, foreign key |
 | `wine_id`   | bigint    | not null, indexed, foreign key |
 
++ Joins table between wines and grapes
 + `belongs_to :grape`
 + `belongs_to :wine`
 
 
-
-  has_many :reviews, dependent: :destroy
-  has_many :favorites, dependent: :destroy
-  has_many :carts, dependent: :destroy
-  has_many :wishlists, dependent: :destroy
-  has_many :follows, foreign_key: :follower_id, dependent: :destroy
-  has_many :followers, through: :follows
 
 
