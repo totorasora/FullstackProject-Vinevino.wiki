@@ -61,7 +61,7 @@
 | column name          | data type | details                        |
 |----------------------|-----------|--------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `rating`             | integer   | not null                       |
+| `rating`             | float     | not null                       |
 | `body`               | string    |                                |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `wine_id`            | integer   | not null, indexed, foreign key |
