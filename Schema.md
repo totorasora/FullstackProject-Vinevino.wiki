@@ -37,14 +37,17 @@
 | `price`       | float     | not null                       |
 | `total_price` | float     | not null                       |
 
++ Joins table between cart and items
+
 
 ## `wishlists`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | bigint    | not null, primary key          |
 | `user_id`   | bigint    | not null, indexed, foreign key |
+| `wine_id`   | bigint    | not null, indexed, foreign key |
 
-+ `belongs_to user`
++ Joins table between users and wines
 
   
 ## `ratings`
@@ -58,8 +61,6 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `user_id` references `users`
-+ index on `user_id`
 + `belongs_to a user`
 
   
@@ -81,7 +82,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ index on `[:wine_id, :wishlist_id], unique: true`
 + `belongs_to wishlist`
 
 
