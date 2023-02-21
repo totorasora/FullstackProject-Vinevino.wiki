@@ -13,9 +13,10 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many ratings`
-+ `has_one wishlist`
-+ `has_one cart`
++ `has_many :ratings`
++ `has_one :wishlist`
++ `has_one :cart`
++ `has_many :wines, through: :wishlist`
 
 
 ## `carts`
@@ -25,9 +26,11 @@
 | `user_id`     | bigint    | not null, indexed, foreign key |
 
 + `belongs_to user`
++ `has_many :cart_wines`
++ `has_many :wines, through: :cart_wines`
+  
 
-
-## `cart_items`
+## `cart_wines`
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
@@ -48,6 +51,8 @@
 | `wine_id`   | bigint    | not null, indexed, foreign key |
 
 + Joins table between users and wines
++ `belongs_to :user`
++ `belongs_to :wine`
 
   
 ## `ratings`
@@ -85,7 +90,27 @@
 + `belongs_to wishlist`
 
 
+## `grapes`
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `grape_type` | string    | not null              |
 
 
+## `wine_grapes`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | bigint    | not null, primary key          |
+| `grape_id`  | integer   | not null, indexed, foreign key |
+| `wine_id`   | bigint    | not null, indexed, foreign key |
+
+
+
+  has_many :reviews, dependent: :destroy
+  has_many :favorites, dependent: :destroy
+  has_many :carts, dependent: :destroy
+  has_many :wishlists, dependent: :destroy
+  has_many :follows, foreign_key: :follower_id, dependent: :destroy
+  has_many :followers, through: :follows
 
 
