@@ -1,18 +1,6 @@
 ```js
 {
   entities: {
-    users: {
-      1: {
-        id: 1,
-        email: "email@email.com",
-        username: "username"
-      },
-      2: {
-        id: 2,
-        email: "email2@email.com",
-        username: "username2"
-      }
-    },
     ratings: {
       1: {
          id: 1,
@@ -31,31 +19,38 @@
     },
     wines: {
       1: {
-        id: 1,
-        name: "Opus One 2010",
-        type: "Red",
-        region: "California",
-        country: "USA",
-        price: 899.99,
-        year: 2010,
-        image: "image_url",
-        winery: "Opus One",
-        bold: 5,
-        tannic: 3,
-        sweet: 1,
-        acidic: 4
+         id: 1,
+         name: "Opus One 2010",
+         type: "Red",
+         grape: "Cabernet Sauvignon"
+         region: "California",
+         country: "USA",
+         price: 899.99,
+         year: 2010,
+         image: "image_url",
+         winery: "Opus One",
+         bold: 5,
+         tannic: 3,
+         sweet: 1,
+         acidic: 4
       }
     },
-    carts: {
-      1: {
-        id: 1,
-        userId: 3       
-      },
-      2: {
-        id: 2,
-        userId: 1 
-      }
-    },
+    cartWines: {
+       1: {
+         id: 1,
+         userId: 3,
+         wineId: 3,
+         quantity: 1,
+         price: 35.55       
+       },
+       2: {
+         id: 2,
+         userId: 1,
+         wineId: 2,
+         quantity: 1,
+         price: 24       
+       }
+     },
   ui: {
     loading: true/false,
     modal: true/false
