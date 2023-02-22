@@ -36,3 +36,6 @@
 
 + `/ratings/ratingId/edit`
   + `RatingForm`
+
++ `cartWines`
+  + `CartComponent`
