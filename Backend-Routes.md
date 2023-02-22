@@ -7,13 +7,16 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
++ `GET /api/users/:id` - returns the current user information
 + `POST /api/users` - sign up
 
 ### `session`
-+ `GET /api/session` - restore session
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
+
+### `wines`
++ `GET /api/wines` - returns list of wines
++ `GET /api/wines/:id` - returns a wine information
 
 ### `ratings`
 + `GET /api/ratings` - returns relevant ratings (filtered by `data`/`params`)
