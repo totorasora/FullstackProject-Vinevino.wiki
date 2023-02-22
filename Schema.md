@@ -27,7 +27,6 @@
 | `wine_id`     | bigint    | not null, indexed, foreign key |
 | `quantity`    | integer   | not null                       |
 | `price`       | float     | not null                       |
-| `total_price` | float     | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
