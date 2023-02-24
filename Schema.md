@@ -74,7 +74,7 @@
 | `price`           | float     | not null                       |
 | `year`            | integer   | not null                       |
 | `image`           | string    | not null                       |
-| `winery`          | integer   | not null                       |
+| `winery`          | string    | not null                       |
 | `bold`            | integer   | not null                       |
 | `tannic`          | integer   | not null                       |
 | `sweet`           | integer   | not null                       |
